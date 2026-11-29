@@ -238,7 +238,16 @@
       "content_hash": "1661ed20dfcdbe3be393394b3c2fda1a0510a33eb56fd7e5bbfe589a62ce50da",
       "dry_run": true,
       "status": "dry_run"
+    },
+    {
+      "topic": "The Overthinking Chess Player",
+      "reel_title": "He Overthought The Winning Move!",
+      "category": "Psychological Parables",
+      "video_file": "/home/runner/work/automationScript/automationScript/output/jigyasa_lab_reel_20261129_221353.mp4",
+      "content_hash": "6c6560b251ef63efacb067688c006614f4a7b8c06796823bf8d252eb2b842c61",
+      "dry_run": true,
+      "status": "dry_run"
     }
   ],
-  "last_updated": "2026-11-29T12:22:06Z"
+  "last_updated": "2026-11-29T22:14:51Z"
 }
