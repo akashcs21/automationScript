@@ -274,7 +274,16 @@
       "content_hash": "3c301d5ee5c52860e73c9a5062b259f2a76b77755858428260de13bf261c7318",
       "dry_run": true,
       "status": "dry_run"
+    },
+    {
+      "topic": "The Paradox of Choice",
+      "reel_title": "Why Too Many Choices Make You Miserable",
+      "category": "Psychology",
+      "video_file": "/home/runner/work/automationScript/automationScript/output/jigyasa_lab_reel_20261203_091833.mp4",
+      "content_hash": "0a20821c4ba47bacb139266500cf0331b23455b98ad3b31cf247ea3fd7456d36",
+      "dry_run": true,
+      "status": "dry_run"
     }
   ],
-  "last_updated": "2026-12-02T04:51:37Z"
+  "last_updated": "2026-12-03T09:19:14Z"
 }
